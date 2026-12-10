@@ -44,8 +44,8 @@
 
 | 仿真演示 | 实飞演示 |
 | :---: | :---: |
-| [![仿真演示](simulation.gif)](simulation.mov) | [![实飞演示](flight-poster.jpg)](flight-demonstration.mp4) |
-| [下载仿真视频](simulation.mov) | [下载实飞视频](flight-demonstration.mp4) |
+| [![仿真演示](simulation.gif)](simulation.mov) | [![实飞预览](flight-preview.gif)](flight-demonstration.mp4) |
+| [下载仿真视频](simulation.mov) | [下载完整实飞 MP4](https://github.com/MrZhou0421/ITS/raw/refs/heads/main/flight-demonstration.mp4) |
 
 ## 引用与许可
 
