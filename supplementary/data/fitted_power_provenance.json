@@ -1,0 +1,77 @@
+{
+  "sample_groups": {
+    "horizontal": {
+      "flights": 23,
+      "samples": 18317,
+      "payload_g": [
+        0,
+        46,
+        70,
+        102,
+        138,
+        163,
+        172,
+        184,
+        216,
+        255
+      ],
+      "sample_counts_by_flight": {
+        "none_1": 1036,
+        "none_2": 1036,
+        "none_3": 844,
+        "none_4": 535,
+        "none_5": 385,
+        "none_6": 1005,
+        "none_7": 982,
+        "one_1": 873,
+        "one_138g_1": 882,
+        "one_2": 965,
+        "one_3": 535,
+        "one_4": 385,
+        "one_46g_1": 826,
+        "one_70g_1": 836,
+        "two_1": 968,
+        "two_117g_138g_1": 855,
+        "two_138g_117g_2": 870,
+        "two_2": 971,
+        "two_3": 567,
+        "two_4": 375,
+        "two_46g_117g_1": 826,
+        "two_70g_102g_1": 715,
+        "two__138g_46g_1": 1045
+      }
+    },
+    "vertical": {
+      "flights": 6,
+      "samples": 3592,
+      "payload_g": [
+        0,
+        102,
+        216
+      ],
+      "sample_counts_by_flight": {
+        "none_1_battery_status_0.csv": 600,
+        "none_2_battery_status_0.csv": 563,
+        "one_1_battery_status_0.csv": 612,
+        "one_2_battery_status_0.csv": 607,
+        "two_1_battery_status_0.csv": 603,
+        "two_2_battery_status_0.csv": 607
+      }
+    }
+  },
+  "ridge_penalty_vertical": 0.1,
+  "ridge_penalty_horizontal": 1.0,
+  "coefficients_px4_axes": [
+    -4.632193283867138,
+    1.6070960781632642,
+    -1.7923115564654146,
+    37.39825667663771,
+    32.86671754603855,
+    2.2050949150701484,
+    -1.1253585546203306,
+    -7.765615322264943,
+    479.1578312911372,
+    -597.2565356635266
+  ],
+  "max_abs_difference_to_stored_coefficients": 4.539614479881493e-07
+}
